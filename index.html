@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f5f6">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Gym Log">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Gym Log</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="view"></main>
+  <div id="timer" hidden>
+    <i id="timer-fill"></i>
+    <span>Rest <b id="timer-left"></b></span>
+    <button data-act="timer-add">+30s</button>
+    <button data-act="timer-stop">Skip</button>
+  </div>
+  <nav>
+    <button data-tab="home">Home</button>
+    <button data-tab="workout">Workout</button>
+    <button data-tab="progress">Progress</button>
+    <button data-tab="calendar">Calendar</button>
+    <button data-tab="settings">Settings</button>
+  </nav>
+  <div id="sheet" hidden></div>
+  <div id="toast" role="status" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
